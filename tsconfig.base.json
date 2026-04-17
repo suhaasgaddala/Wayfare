@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "allowJs": false,
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@wayfare/shared": ["packages/shared/src/index.ts"],
+      "@wayfare/shared/*": ["packages/shared/src/*"],
+      "@wayfare/ui": ["packages/ui/src/index.ts"],
+      "@wayfare/ui/*": ["packages/ui/src/*"]
+    }
+  }
+}
